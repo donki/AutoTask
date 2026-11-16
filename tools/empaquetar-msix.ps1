@@ -29,8 +29,8 @@
 [CmdletBinding()]
 param(
     # Valores de Partner Center (Product management > Product identity). El Publisher es el de la
-    # cuenta sOCratic (comun a todas las apps); el nombre de identidad y el DisplayName hay que
-    # confirmarlos al reservar el nombre en Partner Center (aun no esta reservado, 2026-10-01).
+    # cuenta sOCratic (comun a todas las apps). Nombre reservado el 2026-11-16: producto 9NK4QSH6BVJZ,
+    # PFN sOCratic.sOCAutoTask_6c84vmrh3mfca (los tres valores de abajo, comprobados en Partner Center).
     [string] $IdentityName = "sOCratic.sOCAutoTask",
     [string] $Publisher = "CN=2FC3763A-58D5-473A-840E-D47726B23FE3",
     [string] $PublisherDisplayName = "sOCratic",

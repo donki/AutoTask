@@ -1,9 +1,8 @@
 # Descripción de Store — Español (España)
 
-Todo lo de aquí es para pegar tal cual en el formulario de Partner Center. **Sin enviar** (2026-10-01):
-falta reservar el nombre «sOC AutoTask» en Partner Center y confirmar la identidad del paquete
-(`tools\empaquetar-msix.ps1`, parámetros `-IdentityName` y `-DisplayName`; por defecto
-`sOCratic.sOCAutoTask`).
+Todo lo de aquí es para pegar tal cual en el formulario de Partner Center. **Sin enviar**: el nombre
+«sOC AutoTask» está reservado desde el 2026-11-16 (producto 9NK4QSH6BVJZ; identidad `sOCratic.sOCAutoTask`, ya en
+`tools\empaquetar-msix.ps1`). Hay que enviarla antes del 2027-02-16 o se pierde la reserva.
 
 ---
 

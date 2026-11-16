@@ -69,6 +69,16 @@ macro, recorder, automation, mouse, keyboard, repeat, auto click, autoclicker, t
 
 Productivity (or Utilities & tools).
 
-## Screenshots, logos, dependencies, certification notes, privacy
+## Screenshots
+
+In `capturas/en/` (1600×900, made-up demo macro; regenerate with `tools\capturas-store.ps1`).
+Upload in this order:
+
+1. `01-grabar-y-reproducir.png`: the bar recording, with a finished recording and playing (loop 2 of 5).
+2. `02-editor.png`: the event editor with some events selected, next to the bar.
+3. `03-velocidad-y-repeticiones.png`: Settings (2×, 5 times, pause and countdown), dark mode.
+4. `04-atajos-y-parada.png`: global shortcuts and emergency stop, light mode.
+
+## Logos, dependencies, certification notes, privacy
 
 Same as the Spanish file (`ficha-es-ES.md`).

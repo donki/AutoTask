@@ -74,9 +74,13 @@ Productividad (o Utilidades y herramientas).
 
 ## Capturas de pantalla
 
-Pendientes: se pueden sacar de `tests\AutoTask.UITests\artifacts\` (barra principal, editor,
-ajustes, guía) tras una tanda de pruebas de interfaz, o rehacerlas a 1600×900 con datos de
-demostración.
+En `capturas/es/` y `capturas/en/` (1600×900, con una macro inventada; se rehacen con
+`tools\capturas-store.ps1`, que no roba el foco ni enseña nada en pantalla). Subirlas en este orden:
+
+1. `01-grabar-y-reproducir.png`: la barra grabando, con la grabación hecha y reproduciendo (vuelta 2 de 5).
+2. `02-editor.png`: el editor de eventos con unos eventos seleccionados, junto a la barra.
+3. `03-velocidad-y-repeticiones.png`: Ajustes (2×, 5 veces, pausa y cuenta atrás), en oscuro.
+4. `04-atajos-y-parada.png`: atajos globales y parada de emergencia, en modo claro.
 
 ## Logotipos
 

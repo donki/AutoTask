@@ -89,7 +89,7 @@ Estructura: `src/AutoTask.Core` (toda la lógica, sin interfaz), `src/sOCAutoTas
 
 ## Pruebas
 
-`tests/AutoTask.Tests` (xUnit): **301 pruebas, 301 pasan**. Lógica: formato `.soctask` (ida y
+`tests/AutoTask.Tests` (xUnit): **304 pruebas, 303 pasan y 1 omitida** (2026-12-07). Lógica: formato `.soctask` (ida y
 vuelta, cualquier byte cambiado, cortes en cada posición, versión futura, un millón de eventos),
 importador `.rec`, plan y reproductor con reloj y `SendInput` falsos (velocidades, vueltas, pausas,
 cuenta atrás, espera de modificadores, parada en cada fase, soltar teclas), limpieza del atajo,

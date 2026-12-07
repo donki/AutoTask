@@ -12,6 +12,13 @@ public static class WhatsNew
 
     public static readonly Entry[] Entries =
     [
+        new("2026.12.07.0",
+            [
+                "Los cuadros de texto tienen el menú de la aplicación al pulsar con el botón derecho: Cortar, Copiar, Pegar y Seleccionar todo, con sus iconos, en claro y en oscuro.",
+            ],
+            [
+                "Text boxes have the app's own menu on right-click: Cut, Copy, Paste and Select all, with their icons, in light and dark.",
+            ]),
         new("2026.10.16.0",
             [
                 "Los menús del botón «Más» y del icono junto al reloj tienen el mismo aspecto que en el resto de aplicaciones sOC, con iconos, en tema claro y oscuro.",

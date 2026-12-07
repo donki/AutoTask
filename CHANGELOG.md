@@ -1,5 +1,22 @@
 # Changelog — sOC AutoTask
 
+## 2026.12.07.0 — Menú de los cuadros de texto / Text-box menu
+
+**Español**
+
+- **Botón derecho en los cuadros de texto** (nombre de la tarea, textos que se escriben, atajos…):
+  Cortar, Copiar, Pegar y Seleccionar todo, con sus iconos, en el idioma de la aplicación y con el
+  aspecto de los demás menús, en claro y en oscuro, en vez del menú gris de Windows.
+- El script de entrega enseña el resultado del banco también cuando `dotnet test` responde en
+  castellano («Correctas!»).
+
+**English**
+
+- **Right-click on text boxes** (task name, typed texts, hotkeys…): Cut, Copy, Paste and Select all,
+  with their icons, in the app's language and with the look of the other menus, in light and dark,
+  instead of the grey Windows menu.
+- The delivery script shows the test-bench result also when `dotnet test` answers in Spanish.
+
 ## 2026.10.16.0 — Menús con el aspecto de sOC / sOC-style menus
 
 **Español**

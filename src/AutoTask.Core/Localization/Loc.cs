@@ -11,6 +11,10 @@ public static partial class Loc
 {
     internal static readonly Dictionary<string, string> Spanish = new()
     {
+        ["TextCut"] = "Cortar",
+        ["TextCopy"] = "Copiar",
+        ["TextPaste"] = "Pegar",
+        ["TextSelectAll"] = "Seleccionar todo",
         ["AppTitle"] = "sOC AutoTask",
         ["Untitled"] = "Sin título",
         ["UntitledFile"] = "grabacion",
@@ -322,6 +326,10 @@ public static partial class Loc
 
     internal static readonly Dictionary<string, string> English = new()
     {
+        ["TextCut"] = "Cut",
+        ["TextCopy"] = "Copy",
+        ["TextPaste"] = "Paste",
+        ["TextSelectAll"] = "Select all",
         ["AppTitle"] = "sOC AutoTask",
         ["Untitled"] = "Untitled",
         ["UntitledFile"] = "recording",

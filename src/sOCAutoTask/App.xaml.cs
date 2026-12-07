@@ -61,6 +61,7 @@ public partial class App : Application
         var settings = AppSettings.Load(AppPaths.Current.SettingsFile);
         Loc.Use(settings.Language ?? Loc.SystemLanguage());
         ThemeManager.Apply(settings.Theme);
+        TextMenu.Install(Loc.Get);
         ThemeManager.WatchSystem();
 
         var (file, play, waitPid) = CommandLine.Parse(args);

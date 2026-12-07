@@ -30,7 +30,7 @@ $msixVer = '{0}.{1}.{2}{3}.0' -f $partes[0], $partes[1], $partes[2], $partes[3]
 
 # 2. Banco de pruebas en verde (constitucion general 8.6).
 dotnet build tests\AutoTask.Tests -m:1 -nodeReuse:false -v q --nologo | Out-Null
-dotnet test tests\AutoTask.Tests --no-build 2>&1 | Select-String 'Passed!|Failed!'
+dotnet test tests\AutoTask.Tests --no-build 2>&1 | Select-String 'Passed!|Failed!|Correctas!|Con error!'
 if ($LASTEXITCODE -ne 0) { throw 'Las pruebas no pasan: no se entrega.' }
 
 # 3. Exe + MSIX (el script compila antes el reproductor AOT).
